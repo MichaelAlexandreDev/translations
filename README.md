@@ -11,6 +11,6 @@ All patches apply to the Redump Japanese disc, "Twilight Syndrome - Tansaku-hen 
 | Language | Authors | Download |
 |---|---|---|
 | French (v1.0 + Rumor 4 fix) | Translation: Kenedarbz and Delta Island. Fix: SrStarrk777 | [Releases](../../releases) |
-| Brazilian Portuguese | SrStarrk777, based on campanella999's English translation (with permission) | Coming soon |
+| Brazilian Portuguese (v1.0) | SrStarrk777, based on campanella999's English translation (with permission) | [Releases](../../releases) |
 
 Each release has a readme with the checksums and instructions. Apply with Delta Patcher or `xdelta3`.
