@@ -19,6 +19,12 @@ All patches apply to the Redump Japanese disc, "Twilight Syndrome - Kyuumei-hen 
 
 | Language | Authors | Download |
 |---|---|---|
-| English, Brazilian Portuguese, Spanish, French, German, Italian, Russian (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Releases](../../releases/tag/twilight-syndrome-kyuumei-v0.1-beta1) |
+| English (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-en-v0.1-beta1) |
+| Brazilian Portuguese (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-ptbr-v0.1-beta1) |
+| Spanish (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-es-v0.1-beta1) |
+| French (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-fr-v0.1-beta1) |
+| German (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-de-v0.1-beta1) |
+| Italian (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-it-v0.1-beta1) |
+| Russian (beta 1) | SrStarrk777, translated from Japanese with AI through Ayvu | [Release](../../releases/tag/twilight-syndrome-kyuumei-ru-v0.1-beta1) |
 
 Each release has a readme with the checksums and instructions. Apply with Delta Patcher or `xdelta3`.
